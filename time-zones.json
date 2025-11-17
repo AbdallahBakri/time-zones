@@ -1,0 +1,1741 @@
+{
+  "time-zones": [
+    {
+      "time-zone": "Africa/Algiers"
+    },
+    {
+      "time-zone": "Africa/Cairo"
+    },
+    {
+      "time-zone": "Africa/Casablanca"
+    },
+    {
+      "time-zone": "Africa/Ceuta"
+    },
+    {
+      "time-zone": "Africa/Djibouti"
+    },
+    {
+      "time-zone": "Africa/Freetown"
+    },
+    {
+      "time-zone": "Africa/Johannesburg"
+    },
+    {
+      "time-zone": "Africa/Khartoum"
+    },
+    {
+      "time-zone": "Africa/Mogadishu"
+    },
+    {
+      "time-zone": "Africa/Nairobi"
+    },
+    {
+      "time-zone": "Africa/Nouakchott"
+    },
+    {
+      "time-zone": "Africa/Tripoli"
+    },
+    {
+      "time-zone": "Africa/Tunis"
+    },
+    {
+      "time-zone": "Africa/Windhoek"
+    },
+    {
+      "time-zone": "America/Adak"
+    },
+    {
+      "time-zone": "America/Anchorage"
+    },
+    {
+      "time-zone": "America/Anguilla"
+    },
+    {
+      "time-zone": "America/Araguaina"
+    },
+    {
+      "time-zone": "America/Aruba"
+    },
+    {
+      "time-zone": "America/Asuncion"
+    },
+    {
+      "time-zone": "America/Atka"
+    },
+    {
+      "time-zone": "America/Belem"
+    },
+    {
+      "time-zone": "America/Boa_Vista"
+    },
+    {
+      "time-zone": "America/Bogota"
+    },
+    {
+      "time-zone": "America/Boise"
+    },
+    {
+      "time-zone": "America/Buenos_Aires"
+    },
+    {
+      "time-zone": "America/Cambridge_Bay"
+    },
+    {
+      "time-zone": "America/Cancun"
+    },
+    {
+      "time-zone": "America/Caracas"
+    },
+    {
+      "time-zone": "America/Cayenne"
+    },
+    {
+      "time-zone": "America/Cayman"
+    },
+    {
+      "time-zone": "America/Chicago"
+    },
+    {
+      "time-zone": "America/Chihuahua"
+    },
+    {
+      "time-zone": "America/Costa_Rica"
+    },
+    {
+      "time-zone": "America/Cuiaba"
+    },
+    {
+      "time-zone": "America/Curacao"
+    },
+    {
+      "time-zone": "America/Dawson"
+    },
+    {
+      "time-zone": "America/Dawson_Creek"
+    },
+    {
+      "time-zone": "America/Denver"
+    },
+    {
+      "time-zone": "America/Detroit"
+    },
+    {
+      "time-zone": "America/Edmonton"
+    },
+    {
+      "time-zone": "America/El_Salvador"
+    },
+    {
+      "time-zone": "America/Ensenada"
+    },
+    {
+      "time-zone": "America/Fort_Wayne"
+    },
+    {
+      "time-zone": "America/Fortaleza"
+    },
+    {
+      "time-zone": "America/Godthab"
+    },
+    {
+      "time-zone": "America/Goose_Bay"
+    },
+    {
+      "time-zone": "America/Grand_Turk"
+    },
+    {
+      "time-zone": "America/Guadeloupe"
+    },
+    {
+      "time-zone": "America/Guatemala"
+    },
+    {
+      "time-zone": "America/Guayaquil"
+    },
+    {
+      "time-zone": "America/Halifax"
+    },
+    {
+      "time-zone": "America/Havana"
+    },
+    {
+      "time-zone": "America/Hermosillo"
+    },
+    {
+      "time-zone": "America/Indiana/Indianapolis"
+    },
+    {
+      "time-zone": "America/Indiana/Knox"
+    },
+    {
+      "time-zone": "America/Indiana/Marengo"
+    },
+    {
+      "time-zone": "America/Indiana/Petersburg"
+    },
+    {
+      "time-zone": "America/Indiana/Vevay"
+    },
+    {
+      "time-zone": "America/Indiana/Vincennes"
+    },
+    {
+      "time-zone": "America/Indianapolis"
+    },
+    {
+      "time-zone": "America/Inuvik"
+    },
+    {
+      "time-zone": "America/Iqaluit"
+    },
+    {
+      "time-zone": "America/Jamaica"
+    },
+    {
+      "time-zone": "America/Juneau"
+    },
+    {
+      "time-zone": "America/Kentucky/Louisville"
+    },
+    {
+      "time-zone": "America/Knox_IN"
+    },
+    {
+      "time-zone": "America/La_Paz"
+    },
+    {
+      "time-zone": "America/Lima"
+    },
+    {
+      "time-zone": "America/Los_Angeles"
+    },
+    {
+      "time-zone": "America/Louisville"
+    },
+    {
+      "time-zone": "America/Maceio"
+    },
+    {
+      "time-zone": "America/Managua"
+    },
+    {
+      "time-zone": "America/Manaus"
+    },
+    {
+      "time-zone": "America/Martinique"
+    },
+    {
+      "time-zone": "America/Mazatlan"
+    },
+    {
+      "time-zone": "America/Mexico_City"
+    },
+    {
+      "time-zone": "America/Miquelon"
+    },
+    {
+      "time-zone": "America/Montevideo"
+    },
+    {
+      "time-zone": "America/Montreal"
+    },
+    {
+      "time-zone": "America/Montserrat"
+    },
+    {
+      "time-zone": "America/New_York"
+    },
+    {
+      "time-zone": "America/Nome"
+    },
+    {
+      "time-zone": "America/Noronha"
+    },
+    {
+      "time-zone": "America/Panama"
+    },
+    {
+      "time-zone": "America/Phoenix"
+    },
+    {
+      "time-zone": "America/Porto_Acre"
+    },
+    {
+      "time-zone": "America/Porto_Velho"
+    },
+    {
+      "time-zone": "America/Puerto_Rico"
+    },
+    {
+      "time-zone": "America/Rankin_Inlet"
+    },
+    {
+      "time-zone": "America/Regina"
+    },
+    {
+      "time-zone": "America/Rio_Branco"
+    },
+    {
+      "time-zone": "America/Santiago"
+    },
+    {
+      "time-zone": "America/Sao_Paulo"
+    },
+    {
+      "time-zone": "America/Scoresbysund"
+    },
+    {
+      "time-zone": "America/Shiprock"
+    },
+    {
+      "time-zone": "America/St_Johns"
+    },
+    {
+      "time-zone": "America/St_Thomas"
+    },
+    {
+      "time-zone": "America/Swift_Current"
+    },
+    {
+      "time-zone": "America/Tegucigalpa"
+    },
+    {
+      "time-zone": "America/Thule"
+    },
+    {
+      "time-zone": "America/Thunder_Bay"
+    },
+    {
+      "time-zone": "America/Tijuana"
+    },
+    {
+      "time-zone": "America/Tortola"
+    },
+    {
+      "time-zone": "America/Vancouver"
+    },
+    {
+      "time-zone": "America/Virgin"
+    },
+    {
+      "time-zone": "America/Whitehorse"
+    },
+    {
+      "time-zone": "America/Winnipeg"
+    },
+    {
+      "time-zone": "America/Yellowknife"
+    },
+    {
+      "time-zone": "Arctic/Longyearbyen"
+    },
+    {
+      "time-zone": "Asia/Aden"
+    },
+    {
+      "time-zone": "Asia/Almaty"
+    },
+    {
+      "time-zone": "Asia/Amman"
+    },
+    {
+      "time-zone": "Asia/Anadyr"
+    },
+    {
+      "time-zone": "Asia/Aqtau"
+    },
+    {
+      "time-zone": "Asia/Aqtobe"
+    },
+    {
+      "time-zone": "Asia/Baghdad"
+    },
+    {
+      "time-zone": "Asia/Bahrain"
+    },
+    {
+      "time-zone": "Asia/Baku"
+    },
+    {
+      "time-zone": "Asia/Bangkok"
+    },
+    {
+      "time-zone": "Asia/Beirut"
+    },
+    {
+      "time-zone": "Asia/Bishkek"
+    },
+    {
+      "time-zone": "Asia/Calcutta"
+    },
+    {
+      "time-zone": "Asia/Chongqing"
+    },
+    {
+      "time-zone": "Asia/Chungking"
+    },
+    {
+      "time-zone": "Asia/Dacca"
+    },
+    {
+      "time-zone": "Asia/Damascus"
+    },
+    {
+      "time-zone": "Asia/Dhaka"
+    },
+    {
+      "time-zone": "Asia/Dubai"
+    },
+    {
+      "time-zone": "Asia/Gaza"
+    },
+    {
+      "time-zone": "Asia/Harbin"
+    },
+    {
+      "time-zone": "Asia/Hong_Kong"
+    },
+    {
+      "time-zone": "Asia/Irkutsk"
+    },
+    {
+      "time-zone": "Asia/Istanbul"
+    },
+    {
+      "time-zone": "Asia/Jakarta"
+    },
+    {
+      "time-zone": "Asia/Jayapura"
+    },
+    {
+      "time-zone": "Asia/Jerusalem"
+    },
+    {
+      "time-zone": "Asia/Kabul"
+    },
+    {
+      "time-zone": "Asia/Kamchatka"
+    },
+    {
+      "time-zone": "Asia/Karachi"
+    },
+    {
+      "time-zone": "Asia/Kashgar"
+    },
+    {
+      "time-zone": "Asia/Krasnoyarsk"
+    },
+    {
+      "time-zone": "Asia/Kuala_Lumpur"
+    },
+    {
+      "time-zone": "Asia/Kuching"
+    },
+    {
+      "time-zone": "Asia/Kuwait"
+    },
+    {
+      "time-zone": "Asia/Macao"
+    },
+    {
+      "time-zone": "Asia/Macau"
+    },
+    {
+      "time-zone": "Asia/Magadan"
+    },
+    {
+      "time-zone": "Asia/Makassar"
+    },
+    {
+      "time-zone": "Asia/Manila"
+    },
+    {
+      "time-zone": "Asia/Muscat"
+    },
+    {
+      "time-zone": "Asia/Nicosia"
+    },
+    {
+      "time-zone": "Asia/Novosibirsk"
+    },
+    {
+      "time-zone": "Asia/Omsk"
+    },
+    {
+      "time-zone": "Asia/Qatar"
+    },
+    {
+      "time-zone": "Asia/Rangoon"
+    },
+    {
+      "time-zone": "Asia/Riyadh"
+    },
+    {
+      "time-zone": "Asia/Saigon"
+    },
+    {
+      "time-zone": "Asia/Seoul"
+    },
+    {
+      "time-zone": "Asia/Shanghai"
+    },
+    {
+      "time-zone": "Asia/Singapore"
+    },
+    {
+      "time-zone": "Asia/Taipei"
+    },
+    {
+      "time-zone": "Asia/Tashkent"
+    },
+    {
+      "time-zone": "Asia/Tbilisi"
+    },
+    {
+      "time-zone": "Asia/Tehran"
+    },
+    {
+      "time-zone": "Asia/Tel_Aviv"
+    },
+    {
+      "time-zone": "Asia/Tokyo"
+    },
+    {
+      "time-zone": "Asia/Ujung_Pandang"
+    },
+    {
+      "time-zone": "Asia/Urumqi"
+    },
+    {
+      "time-zone": "Asia/Vladivostok"
+    },
+    {
+      "time-zone": "Asia/Yakutsk"
+    },
+    {
+      "time-zone": "Asia/Yekaterinburg"
+    },
+    {
+      "time-zone": "Asia/Yerevan"
+    },
+    {
+      "time-zone": "Atlantic/Azores"
+    },
+    {
+      "time-zone": "Atlantic/Bermuda"
+    },
+    {
+      "time-zone": "Atlantic/Canary"
+    },
+    {
+      "time-zone": "Atlantic/Faeroe"
+    },
+    {
+      "time-zone": "Atlantic/Jan_Mayen"
+    },
+    {
+      "time-zone": "Atlantic/Madeira"
+    },
+    {
+      "time-zone": "Atlantic/Reykjavik"
+    },
+    {
+      "time-zone": "Atlantic/St_Helena"
+    },
+    {
+      "time-zone": "Atlantic/Stanley"
+    },
+    {
+      "time-zone": "Australia/ACT"
+    },
+    {
+      "time-zone": "Australia/Adelaide"
+    },
+    {
+      "time-zone": "Australia/Brisbane"
+    },
+    {
+      "time-zone": "Australia/Broken_Hill"
+    },
+    {
+      "time-zone": "Australia/Canberra"
+    },
+    {
+      "time-zone": "Australia/Darwin"
+    },
+    {
+      "time-zone": "Australia/Hobart"
+    },
+    {
+      "time-zone": "Australia/LHI"
+    },
+    {
+      "time-zone": "Australia/Lindeman"
+    },
+    {
+      "time-zone": "Australia/Lord_Howe"
+    },
+    {
+      "time-zone": "Australia/Melbourne"
+    },
+    {
+      "time-zone": "Australia/NSW"
+    },
+    {
+      "time-zone": "Australia/North"
+    },
+    {
+      "time-zone": "Australia/Perth"
+    },
+    {
+      "time-zone": "Australia/Queensland"
+    },
+    {
+      "time-zone": "Australia/South"
+    },
+    {
+      "time-zone": "Australia/Sydney"
+    },
+    {
+      "time-zone": "Australia/Tasmania"
+    },
+    {
+      "time-zone": "Australia/Victoria"
+    },
+    {
+      "time-zone": "Australia/West"
+    },
+    {
+      "time-zone": "Australia/Yancowinna"
+    },
+    {
+      "time-zone": "Brazil/Acre"
+    },
+    {
+      "time-zone": "Brazil/DeNoronha"
+    },
+    {
+      "time-zone": "Brazil/East"
+    },
+    {
+      "time-zone": "Brazil/West"
+    },
+    {
+      "time-zone": "CET"
+    },
+    {
+      "time-zone": "CST6CDT"
+    },
+    {
+      "time-zone": "Canada/Atlantic"
+    },
+    {
+      "time-zone": "Canada/Central"
+    },
+    {
+      "time-zone": "Canada/East-Saskatchewan"
+    },
+    {
+      "time-zone": "Canada/Eastern"
+    },
+    {
+      "time-zone": "Canada/Mountain"
+    },
+    {
+      "time-zone": "Canada/Newfoundland"
+    },
+    {
+      "time-zone": "Canada/Pacific"
+    },
+    {
+      "time-zone": "Canada/Saskatchewan"
+    },
+    {
+      "time-zone": "Canada/Yukon"
+    },
+    {
+      "time-zone": "Chile/Continental"
+    },
+    {
+      "time-zone": "Chile/EasterIsland"
+    },
+    {
+      "time-zone": "Cuba"
+    },
+    {
+      "time-zone": "EET"
+    },
+    {
+      "time-zone": "EST"
+    },
+    {
+      "time-zone": "EST5EDT"
+    },
+    {
+      "time-zone": "Egypt"
+    },
+    {
+      "time-zone": "Eire"
+    },
+    {
+      "time-zone": "Etc/GMT"
+    },
+    {
+      "time-zone": "Etc/GMT+0"
+    },
+    {
+      "time-zone": "GMT-000"
+    },
+    {
+      "time-zone": "GMT-0000"
+    },
+    {
+      "time-zone": "GMT-00:00"
+    },
+    {
+      "time-zone": "GMT-0:00"
+    },
+    {
+      "time-zone": "UTC-000"
+    },
+    {
+      "time-zone": "UTC-0000"
+    },
+    {
+      "time-zone": "UTC-00:00"
+    },
+    {
+      "time-zone": "UTC-0:00"
+    },
+    {
+      "time-zone": "Etc/GMT+1"
+    },
+    {
+      "time-zone": "GMT-0100"
+    },
+    {
+      "time-zone": "GMT-01:00"
+    },
+    {
+      "time-zone": "GMT-100"
+    },
+    {
+      "time-zone": "GMT-1:00"
+    },
+    {
+      "time-zone": "UTC-0100"
+    },
+    {
+      "time-zone": "UTC-01:00"
+    },
+    {
+      "time-zone": "UTC-100"
+    },
+    {
+      "time-zone": "UTC-1:00"
+    },
+    {
+      "time-zone": "Etc/GMT+10"
+    },
+    {
+      "time-zone": "GMT-1000"
+    },
+    {
+      "time-zone": "GMT-10:00"
+    },
+    {
+      "time-zone": "UTC-1000"
+    },
+    {
+      "time-zone": "UTC-10:00"
+    },
+    {
+      "time-zone": "Etc/GMT+11"
+    },
+    {
+      "time-zone": "GMT-1100"
+    },
+    {
+      "time-zone": "GMT-11:00"
+    },
+    {
+      "time-zone": "UTC-1100"
+    },
+    {
+      "time-zone": "UTC-11:00"
+    },
+    {
+      "time-zone": "Etc/GMT+12"
+    },
+    {
+      "time-zone": "GMT-1200"
+    },
+    {
+      "time-zone": "GMT-12:00"
+    },
+    {
+      "time-zone": "UTC-1200"
+    },
+    {
+      "time-zone": "UTC-12:00"
+    },
+    {
+      "time-zone": "Etc/GMT+2"
+    },
+    {
+      "time-zone": "GMT-0200"
+    },
+    {
+      "time-zone": "GMT-02:00"
+    },
+    {
+      "time-zone": "GMT-200"
+    },
+    {
+      "time-zone": "GMT-2:00"
+    },
+    {
+      "time-zone": "UTC-0200"
+    },
+    {
+      "time-zone": "UTC-02:00"
+    },
+    {
+      "time-zone": "UTC-200"
+    },
+    {
+      "time-zone": "UTC-2:00"
+    },
+    {
+      "time-zone": "Etc/GMT+3"
+    },
+    {
+      "time-zone": "GMT-0300"
+    },
+    {
+      "time-zone": "GMT-03:00"
+    },
+    {
+      "time-zone": "GMT-300"
+    },
+    {
+      "time-zone": "GMT-3:00"
+    },
+    {
+      "time-zone": "UTC-0300"
+    },
+    {
+      "time-zone": "UTC-03:00"
+    },
+    {
+      "time-zone": "UTC-300"
+    },
+    {
+      "time-zone": "UTC-3:00"
+    },
+    {
+      "time-zone": "EDT"
+    },
+    {
+      "time-zone": "Etc/GMT+4"
+    },
+    {
+      "time-zone": "GMT-0400"
+    },
+    {
+      "time-zone": "GMT-04:00"
+    },
+    {
+      "time-zone": "GMT-400"
+    },
+    {
+      "time-zone": "GMT-4:00"
+    },
+    {
+      "time-zone": "UTC-0400"
+    },
+    {
+      "time-zone": "UTC-04:00"
+    },
+    {
+      "time-zone": "UTC-400"
+    },
+    {
+      "time-zone": "UTC-4:00"
+    },
+    {
+      "time-zone": "CDT"
+    },
+    {
+      "time-zone": "Etc/GMT+5"
+    },
+    {
+      "time-zone": "GMT-0500"
+    },
+    {
+      "time-zone": "GMT-05:00"
+    },
+    {
+      "time-zone": "GMT-500"
+    },
+    {
+      "time-zone": "GMT-5:00"
+    },
+    {
+      "time-zone": "UTC-0500"
+    },
+    {
+      "time-zone": "UTC-05:00"
+    },
+    {
+      "time-zone": "UTC-500"
+    },
+    {
+      "time-zone": "UTC-5:00"
+    },
+    {
+      "time-zone": "CST"
+    },
+    {
+      "time-zone": "Etc/GMT+6"
+    },
+    {
+      "time-zone": "GMT-0600"
+    },
+    {
+      "time-zone": "GMT-06:00"
+    },
+    {
+      "time-zone": "GMT-600"
+    },
+    {
+      "time-zone": "GMT-6:00"
+    },
+    {
+      "time-zone": "MDT"
+    },
+    {
+      "time-zone": "UTC-0600"
+    },
+    {
+      "time-zone": "UTC-06:00"
+    },
+    {
+      "time-zone": "UTC-600"
+    },
+    {
+      "time-zone": "UTC-6:00"
+    },
+    {
+      "time-zone": "Etc/GMT+7"
+    },
+    {
+      "time-zone": "GMT-0700"
+    },
+    {
+      "time-zone": "GMT-07:00"
+    },
+    {
+      "time-zone": "GMT-700"
+    },
+    {
+      "time-zone": "GMT-7:00"
+    },
+    {
+      "time-zone": "PDT"
+    },
+    {
+      "time-zone": "UTC-0700"
+    },
+    {
+      "time-zone": "UTC-07:00"
+    },
+    {
+      "time-zone": "UTC-700"
+    },
+    {
+      "time-zone": "UTC-7:00"
+    },
+    {
+      "time-zone": "Etc/GMT+8"
+    },
+    {
+      "time-zone": "GMT-0800"
+    },
+    {
+      "time-zone": "GMT-08:00"
+    },
+    {
+      "time-zone": "GMT-800"
+    },
+    {
+      "time-zone": "GMT-8:00"
+    },
+    {
+      "time-zone": "PST"
+    },
+    {
+      "time-zone": "UTC-0800"
+    },
+    {
+      "time-zone": "UTC-08:00"
+    },
+    {
+      "time-zone": "UTC-800"
+    },
+    {
+      "time-zone": "UTC-8:00"
+    },
+    {
+      "time-zone": "Etc/GMT+9"
+    },
+    {
+      "time-zone": "GMT-0900"
+    },
+    {
+      "time-zone": "GMT-09:00"
+    },
+    {
+      "time-zone": "GMT-900"
+    },
+    {
+      "time-zone": "GMT-9:00"
+    },
+    {
+      "time-zone": "UTC-0900"
+    },
+    {
+      "time-zone": "UTC-09:00"
+    },
+    {
+      "time-zone": "UTC-900"
+    },
+    {
+      "time-zone": "UTC-9:00"
+    },
+    {
+      "time-zone": "Etc/GMT-0"
+    },
+    {
+      "time-zone": "GMT+000"
+    },
+    {
+      "time-zone": "GMT+0000"
+    },
+    {
+      "time-zone": "GMT+00:00"
+    },
+    {
+      "time-zone": "GMT+0:00"
+    },
+    {
+      "time-zone": "UTC+000"
+    },
+    {
+      "time-zone": "UTC+0000"
+    },
+    {
+      "time-zone": "UTC+00:00"
+    },
+    {
+      "time-zone": "UTC+0:00"
+    },
+    {
+      "time-zone": "Etc/GMT-1"
+    },
+    {
+      "time-zone": "GMT+0100"
+    },
+    {
+      "time-zone": "GMT+01:00"
+    },
+    {
+      "time-zone": "GMT+100"
+    },
+    {
+      "time-zone": "GMT+1:00"
+    },
+    {
+      "time-zone": "UTC+0100"
+    },
+    {
+      "time-zone": "UTC+01:00"
+    },
+    {
+      "time-zone": "UTC+100"
+    },
+    {
+      "time-zone": "UTC+1:00"
+    },
+    {
+      "time-zone": "Etc/GMT-10"
+    },
+    {
+      "time-zone": "GMT+1000"
+    },
+    {
+      "time-zone": "GMT+10:00"
+    },
+    {
+      "time-zone": "UTC+1000"
+    },
+    {
+      "time-zone": "UTC+10:00"
+    },
+    {
+      "time-zone": "Etc/GMT-11"
+    },
+    {
+      "time-zone": "GMT+1100"
+    },
+    {
+      "time-zone": "GMT+11:00"
+    },
+    {
+      "time-zone": "UTC+1100"
+    },
+    {
+      "time-zone": "UTC+11:00"
+    },
+    {
+      "time-zone": "Etc/GMT-12"
+    },
+    {
+      "time-zone": "GMT+1200"
+    },
+    {
+      "time-zone": "GMT+12:00"
+    },
+    {
+      "time-zone": "UTC+1200"
+    },
+    {
+      "time-zone": "UTC+12:00"
+    },
+    {
+      "time-zone": "Etc/GMT-13"
+    },
+    {
+      "time-zone": "Etc/GMT-14"
+    },
+    {
+      "time-zone": "Etc/GMT-2"
+    },
+    {
+      "time-zone": "GMT+0200"
+    },
+    {
+      "time-zone": "GMT+02:00"
+    },
+    {
+      "time-zone": "GMT+200"
+    },
+    {
+      "time-zone": "GMT+2:00"
+    },
+    {
+      "time-zone": "UTC+0200"
+    },
+    {
+      "time-zone": "UTC+02:00"
+    },
+    {
+      "time-zone": "UTC+200"
+    },
+    {
+      "time-zone": "UTC+2:00"
+    },
+    {
+      "time-zone": "Etc/GMT-3"
+    },
+    {
+      "time-zone": "GMT+0300"
+    },
+    {
+      "time-zone": "GMT+03:00"
+    },
+    {
+      "time-zone": "GMT+300"
+    },
+    {
+      "time-zone": "GMT+3:00"
+    },
+    {
+      "time-zone": "UTC+0300"
+    },
+    {
+      "time-zone": "UTC+03:00"
+    },
+    {
+      "time-zone": "UTC+300"
+    },
+    {
+      "time-zone": "UTC+3:00"
+    },
+    {
+      "time-zone": "Etc/GMT-4"
+    },
+    {
+      "time-zone": "GMT+0400"
+    },
+    {
+      "time-zone": "GMT+04:00"
+    },
+    {
+      "time-zone": "GMT+400"
+    },
+    {
+      "time-zone": "GMT+4:00"
+    },
+    {
+      "time-zone": "UTC+0400"
+    },
+    {
+      "time-zone": "UTC+04:00"
+    },
+    {
+      "time-zone": "UTC+400"
+    },
+    {
+      "time-zone": "UTC+4:00"
+    },
+    {
+      "time-zone": "Etc/GMT-5"
+    },
+    {
+      "time-zone": "GMT+0500"
+    },
+    {
+      "time-zone": "GMT+05:00"
+    },
+    {
+      "time-zone": "GMT+500"
+    },
+    {
+      "time-zone": "GMT+5:00"
+    },
+    {
+      "time-zone": "UTC+0500"
+    },
+    {
+      "time-zone": "UTC+05:00"
+    },
+    {
+      "time-zone": "UTC+500"
+    },
+    {
+      "time-zone": "UTC+5:00"
+    },
+    {
+      "time-zone": "Etc/GMT-6"
+    },
+    {
+      "time-zone": "GMT+0600"
+    },
+    {
+      "time-zone": "GMT+06:00"
+    },
+    {
+      "time-zone": "GMT+600"
+    },
+    {
+      "time-zone": "GMT+6:00"
+    },
+    {
+      "time-zone": "UTC+0600"
+    },
+    {
+      "time-zone": "UTC+06:00"
+    },
+    {
+      "time-zone": "UTC+600"
+    },
+    {
+      "time-zone": "UTC+6:00"
+    },
+    {
+      "time-zone": "Etc/GMT-7"
+    },
+    {
+      "time-zone": "GMT+0700"
+    },
+    {
+      "time-zone": "GMT+07:00"
+    },
+    {
+      "time-zone": "GMT+700"
+    },
+    {
+      "time-zone": "GMT+7:00"
+    },
+    {
+      "time-zone": "UTC+0700"
+    },
+    {
+      "time-zone": "UTC+07:00"
+    },
+    {
+      "time-zone": "UTC+700"
+    },
+    {
+      "time-zone": "UTC+7:00"
+    },
+    {
+      "time-zone": "Etc/GMT-8"
+    },
+    {
+      "time-zone": "GMT+0800"
+    },
+    {
+      "time-zone": "GMT+08:00"
+    },
+    {
+      "time-zone": "GMT+800"
+    },
+    {
+      "time-zone": "GMT+8:00"
+    },
+    {
+      "time-zone": "UTC+0800"
+    },
+    {
+      "time-zone": "UTC+08:00"
+    },
+    {
+      "time-zone": "UTC+800"
+    },
+    {
+      "time-zone": "UTC+8:00"
+    },
+    {
+      "time-zone": "Etc/GMT-9"
+    },
+    {
+      "time-zone": "GMT+0900"
+    },
+    {
+      "time-zone": "GMT+09:00"
+    },
+    {
+      "time-zone": "GMT+900"
+    },
+    {
+      "time-zone": "GMT+9:00"
+    },
+    {
+      "time-zone": "UTC+0900"
+    },
+    {
+      "time-zone": "UTC+09:00"
+    },
+    {
+      "time-zone": "UTC+900"
+    },
+    {
+      "time-zone": "UTC+9:00"
+    },
+    {
+      "time-zone": "Etc/GMT0"
+    },
+    {
+      "time-zone": "Etc/Greenwich"
+    },
+    {
+      "time-zone": "Europe/Amsterdam"
+    },
+    {
+      "time-zone": "Europe/Athens"
+    },
+    {
+      "time-zone": "Europe/Belfast"
+    },
+    {
+      "time-zone": "Europe/Belgrade"
+    },
+    {
+      "time-zone": "Europe/Berlin"
+    },
+    {
+      "time-zone": "Europe/Bratislava"
+    },
+    {
+      "time-zone": "Europe/Brussels"
+    },
+    {
+      "time-zone": "Europe/Bucharest"
+    },
+    {
+      "time-zone": "Europe/Budapest"
+    },
+    {
+      "time-zone": "Europe/Copenhagen"
+    },
+    {
+      "time-zone": "Europe/Dublin"
+    },
+    {
+      "time-zone": "Europe/Gibraltar"
+    },
+    {
+      "time-zone": "Europe/Guernsey"
+    },
+    {
+      "time-zone": "Europe/Helsinki"
+    },
+    {
+      "time-zone": "Europe/Isle_of_Man"
+    },
+    {
+      "time-zone": "Europe/Istanbul"
+    },
+    {
+      "time-zone": "Europe/Jersey"
+    },
+    {
+      "time-zone": "Europe/Kaliningrad"
+    },
+    {
+      "time-zone": "Europe/Kiev"
+    },
+    {
+      "time-zone": "Europe/Lisbon"
+    },
+    {
+      "time-zone": "Europe/Ljubljana"
+    },
+    {
+      "time-zone": "Europe/London"
+    },
+    {
+      "time-zone": "Europe/Luxembourg"
+    },
+    {
+      "time-zone": "Europe/Madrid"
+    },
+    {
+      "time-zone": "Europe/Mariehamn"
+    },
+    {
+      "time-zone": "Europe/Minsk"
+    },
+    {
+      "time-zone": "Europe/Monaco"
+    },
+    {
+      "time-zone": "Europe/Moscow"
+    },
+    {
+      "time-zone": "Europe/Nicosia"
+    },
+    {
+      "time-zone": "Europe/Oslo"
+    },
+    {
+      "time-zone": "Europe/Paris"
+    },
+    {
+      "time-zone": "Europe/Podgorica"
+    },
+    {
+      "time-zone": "Europe/Prague"
+    },
+    {
+      "time-zone": "Europe/Riga"
+    },
+    {
+      "time-zone": "Europe/Rome"
+    },
+    {
+      "time-zone": "Europe/Samara"
+    },
+    {
+      "time-zone": "Europe/San_Marino"
+    },
+    {
+      "time-zone": "Europe/Sarajevo"
+    },
+    {
+      "time-zone": "Europe/Simferopol"
+    },
+    {
+      "time-zone": "Europe/Skopje"
+    },
+    {
+      "time-zone": "Europe/Sofia"
+    },
+    {
+      "time-zone": "Europe/Stockholm"
+    },
+    {
+      "time-zone": "Europe/Tallinn"
+    },
+    {
+      "time-zone": "Europe/Tirane"
+    },
+    {
+      "time-zone": "Europe/Uzhgorod"
+    },
+    {
+      "time-zone": "Europe/Vatican"
+    },
+    {
+      "time-zone": "Europe/Vienna"
+    },
+    {
+      "time-zone": "Europe/Vilnius"
+    },
+    {
+      "time-zone": "Europe/Volgograd"
+    },
+    {
+      "time-zone": "Europe/Warsaw"
+    },
+    {
+      "time-zone": "Europe/Zagreb"
+    },
+    {
+      "time-zone": "Europe/Zaporozhye"
+    },
+    {
+      "time-zone": "Europe/Zurich"
+    },
+    {
+      "time-zone": "GB"
+    },
+    {
+      "time-zone": "GB-Eire"
+    },
+    {
+      "time-zone": "GMT"
+    },
+    {
+      "time-zone": "GMT+0"
+    },
+    {
+      "time-zone": "GMT-0"
+    },
+    {
+      "time-zone": "GMT0"
+    },
+    {
+      "time-zone": "Greenwich"
+    },
+    {
+      "time-zone": "HST"
+    },
+    {
+      "time-zone": "Hongkong"
+    },
+    {
+      "time-zone": "Iceland"
+    },
+    {
+      "time-zone": "Indian/Chagos"
+    },
+    {
+      "time-zone": "Indian/Christmas"
+    },
+    {
+      "time-zone": "Indian/Cocos"
+    },
+    {
+      "time-zone": "Indian/Mayotte"
+    },
+    {
+      "time-zone": "Indian/Reunion"
+    },
+    {
+      "time-zone": "Iran"
+    },
+    {
+      "time-zone": "Israel"
+    },
+    {
+      "time-zone": "Jamaica"
+    },
+    {
+      "time-zone": "Japan"
+    },
+    {
+      "time-zone": "Kwajalein"
+    },
+    {
+      "time-zone": "Libya"
+    },
+    {
+      "time-zone": "MET"
+    },
+    {
+      "time-zone": "MST"
+    },
+    {
+      "time-zone": "MST7MDT"
+    },
+    {
+      "time-zone": "Mexico/BajaNorte"
+    },
+    {
+      "time-zone": "Mexico/BajaSur"
+    },
+    {
+      "time-zone": "Mexico/General"
+    },
+    {
+      "time-zone": "NZ"
+    },
+    {
+      "time-zone": "NZ-CHAT"
+    },
+    {
+      "time-zone": "Navajo"
+    },
+    {
+      "time-zone": "PRC"
+    },
+    {
+      "time-zone": "PST8PDT"
+    },
+    {
+      "time-zone": "Pacific/Auckland"
+    },
+    {
+      "time-zone": "Pacific/Chatham"
+    },
+    {
+      "time-zone": "Pacific/Easter"
+    },
+    {
+      "time-zone": "Pacific/Fakaofo"
+    },
+    {
+      "time-zone": "Pacific/Fiji"
+    },
+    {
+      "time-zone": "Pacific/Gambier"
+    },
+    {
+      "time-zone": "Pacific/Guam"
+    },
+    {
+      "time-zone": "Pacific/Honolulu"
+    },
+    {
+      "time-zone": "Pacific/Johnston"
+    },
+    {
+      "time-zone": "Pacific/Kiritimati"
+    },
+    {
+      "time-zone": "Pacific/Kwajalein"
+    },
+    {
+      "time-zone": "Pacific/Marquesas"
+    },
+    {
+      "time-zone": "Pacific/Midway"
+    },
+    {
+      "time-zone": "Pacific/Niue"
+    },
+    {
+      "time-zone": "Pacific/Norfolk"
+    },
+    {
+      "time-zone": "Pacific/Noumea"
+    },
+    {
+      "time-zone": "Pacific/Pago_Pago"
+    },
+    {
+      "time-zone": "Pacific/Pitcairn"
+    },
+    {
+      "time-zone": "Pacific/Rarotonga"
+    },
+    {
+      "time-zone": "Pacific/Saipan"
+    },
+    {
+      "time-zone": "Pacific/Samoa"
+    },
+    {
+      "time-zone": "Pacific/Tahiti"
+    },
+    {
+      "time-zone": "Pacific/Tongatapu"
+    },
+    {
+      "time-zone": "Pacific/Wake"
+    },
+    {
+      "time-zone": "Pacific/Wallis"
+    },
+    {
+      "time-zone": "Poland"
+    },
+    {
+      "time-zone": "Portugal"
+    },
+    {
+      "time-zone": "ROC"
+    },
+    {
+      "time-zone": "ROK"
+    },
+    {
+      "time-zone": "Singapore"
+    },
+    {
+      "time-zone": "Turkey"
+    },
+    {
+      "time-zone": "US/Alaska"
+    },
+    {
+      "time-zone": "US/Aleutian"
+    },
+    {
+      "time-zone": "US/Arizona"
+    },
+    {
+      "time-zone": "US/Central"
+    },
+    {
+      "time-zone": "US/East-Indiana"
+    },
+    {
+      "time-zone": "US/Eastern"
+    },
+    {
+      "time-zone": "US/Hawaii"
+    },
+    {
+      "time-zone": "US/Indiana-Starke"
+    },
+    {
+      "time-zone": "US/Michigan"
+    },
+    {
+      "time-zone": "US/Mountain"
+    },
+    {
+      "time-zone": "US/Pacific"
+    },
+    {
+      "time-zone": "US/Pacific-New"
+    },
+    {
+      "time-zone": "US/Samoa"
+    },
+    {
+      "time-zone": "UTC"
+    },
+    {
+      "time-zone": "W-SU"
+    },
+    {
+      "time-zone": "WET"
+    }
+  ]
+}
